@@ -10,7 +10,7 @@
   padding: var(--spacer-lg);
   padding-bottom: calc(2 * var(--spacer-2xl));
 
-  @media (min-width: 600px /* var(--tablet) */) {
+  @media (--tablet) {
     padding: var(--spacer-2xl);
     padding-bottom: calc(2 * var(--spacer-2xl));
   }

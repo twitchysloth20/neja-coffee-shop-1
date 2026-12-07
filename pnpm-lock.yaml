@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@neja-digital/react-ui':
-        specifier: ^0.6.1
-        version: 0.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^0.7.0
+        version: 0.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       isbot:
         specifier: ^5
         version: 5.2.2
@@ -33,6 +33,9 @@ importers:
       '@neja-digital/config':
         specifier: ^0.1.0
         version: 0.1.0(eslint@10.14.0)(typescript@6.0.3)
+      '@neja-digital/css':
+        specifier: ^0.7.0
+        version: 0.7.0
       '@react-router/dev':
         specifier: ^8.4.0
         version: 8.5.1(react-router@8.5.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.6))
@@ -295,8 +298,11 @@ packages:
       eslint: ^10.0.0
       typescript: '>=5.9.0'
 
-  '@neja-digital/react-ui@0.6.1':
-    resolution: {integrity: sha512-sc++nkj2W5gyoSnMhz+Tb2g+aa2UzxTWsiB/F8nE2mQtn642xpNWDw+H5pv3gCwQ57IYjbqaIDLeP5kk3avn5w==, tarball: https://npm.pkg.github.com/download/@neja-digital/react-ui/0.6.1/fd60a968220a2d8512271bae22a9127ce033ba78}
+  '@neja-digital/css@0.7.0':
+    resolution: {integrity: sha512-frIfkBal4+qJeEmgD+OTRYshQgpfPA7YjtM0eUf9e7mUJ2Yo6E0qfThHW3sGtAo7hhPq85NRUenJuMUY2nYjOA==, tarball: https://npm.pkg.github.com/download/@neja-digital/css/0.7.0/6e7fde5fb75ad4e819ff13709892e5ed39ad00a1}
+
+  '@neja-digital/react-ui@0.7.0':
+    resolution: {integrity: sha512-z3lUgVpeScuxutCXmDSuQNQN/xMGwuv56i/Gt3SJ2gDkNPoRikjee3yLUAW9s6+QN24/7MgQ7vofwzTAtKyGDw==, tarball: https://npm.pkg.github.com/download/@neja-digital/react-ui/0.7.0/2f92b791110f16a6f543ab47f8233727864b006d}
     peerDependencies:
       react: ^19.2.6
       react-dom: ^19.2.6
@@ -1528,7 +1534,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@neja-digital/react-ui@0.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@neja-digital/css@0.7.0': {}
+
+  '@neja-digital/react-ui@0.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       classnames: 2.5.1
       react: 19.3.1

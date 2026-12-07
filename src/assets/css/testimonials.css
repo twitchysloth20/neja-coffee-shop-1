@@ -8,7 +8,7 @@
     gap: var(--spacer-2xl);
     flex-wrap: wrap;
 
-    @media (min-width: 1024px /* var(--desktop) */) {
+    @media (--desktop) {
       flex-wrap: nowrap;
     }
   }

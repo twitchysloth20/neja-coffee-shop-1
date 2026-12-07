@@ -1,9 +1,11 @@
+@import "@neja-digital/css/vars/breakpoints.css";
+
 .nj-card {
   &.raised-emphasized {
     box-shadow: var(--box-shadow-medium);
   }
 
-  @media (min-width: 1024px /* var(--desktop) */) {
+  @media (--desktop) {
     &.raised-emphasized {
       box-shadow: var(--box-shadow-emphasized);
     }
