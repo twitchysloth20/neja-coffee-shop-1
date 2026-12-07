@@ -7,7 +7,7 @@
     flex-grow: 1;
     text-align: center;
 
-    @media (min-width: 768px /* var(--small-laptop) */) {
+    @media (--small-laptop) {
       flex-shrink: 0;
     }
 
@@ -30,7 +30,7 @@
     text-align: center;
     margin-top: var(--spacer-xl);
 
-    @media (min-width: 768px /* var(--small-laptop) */) {
+    @media (--small-laptop) {
       text-align: right;
     }
   }

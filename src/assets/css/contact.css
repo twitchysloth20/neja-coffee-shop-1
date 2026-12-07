@@ -6,7 +6,7 @@
     flex-wrap: wrap;
     margin-top: var(--spacer-2xl);
 
-    @media (min-width: 768px /* var(--small-laptop) */) {
+    @media (--small-laptop) {
       flex-wrap: nowrap;
     }
 

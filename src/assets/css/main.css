@@ -1,8 +1,13 @@
+@import "@neja-digital/css/vars/breakpoints.css";
 @import "./homepage.css";
+
+/* 125% = 20px at the default browser setting; a percentage (unlike px) still follows the visitor's font-size setting */
+html {
+  font-size: 125%;
+}
 
 html, body {
   margin: 0;
-  font-size: 20px;
 }
 
 * {
@@ -21,8 +26,4 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
   font-style: normal;
   line-height: 1.25em;
-}
-
-.theme-provider {
-  background-color: var(--background);
 }

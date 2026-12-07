@@ -9,6 +9,14 @@ export default defineConfig({
     reactRouter(),
     babel({ presets: [reactCompilerPreset()] }),
   ],
+  css: {
+    // lightningcss resolves the @custom-media breakpoints imported from @neja-digital/css (vars/breakpoints.css),
+    // so the template's media queries share the library's single source: `@media (--tablet) { ... }`
+    transformer: 'lightningcss',
+    lightningcss: {
+      drafts: { customMedia: true },
+    },
+  },
   optimizeDeps: {
     // Used by the root route. Without this Vite discovers it late and re-optimizes while the page is loaded,
     // which leaves the browser with mismatched cached modules
