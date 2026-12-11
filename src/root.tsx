@@ -12,11 +12,12 @@ import '@neja-digital/react-ui/react-ui.css';
 import './assets/css/main.css';
 
 import { CookieManager } from 'react-cookie-manager';
+import { siteConfig } from './config/site.config';
 import { theme } from './config/theme';
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang={siteConfig.seo.lang}>
       <head>
         <meta charSet="UTF-8" />
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -27,7 +28,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           rel="stylesheet"
         />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>coffee-shop-1</title>
+        <title>{siteConfig.seo.defaultTitle}</title>
         <Meta />
         <Links />
       </head>
