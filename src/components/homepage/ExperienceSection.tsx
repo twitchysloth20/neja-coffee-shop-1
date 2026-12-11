@@ -1,4 +1,4 @@
-import { NJButton, NJCard, NJFullSection, NJTextSection1, type TNJCardProps } from '@neja-digital/react-ui';
+import { NJButtonLink, NJCard, NJFullSection, NJTextSection1, type TNJCardProps } from '@neja-digital/react-ui';
 import { experience } from '../../content/home';
 
 export default function ExperienceSection() {
@@ -29,21 +29,15 @@ export default function ExperienceSection() {
     <NJCard {...highlightsProps} />
   );
 
-  const scrollToTarget = () => {
-    document.querySelector(cta.href)?.scrollIntoView({
-      behavior: 'smooth',
-    });
-  };
-
   const ctaButtonsJsx = (
-    <NJButton
+    <NJButtonLink
       njVariant="solid"
       njColor="primary"
       njRounded="tight"
-      onClick={scrollToTarget}
+      href={cta.href}
     >
       {cta.label}
-    </NJButton>
+    </NJButtonLink>
   );
 
   return (
