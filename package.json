@@ -12,7 +12,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@neja-digital/react-ui": "^0.7.0",
+    "@neja-digital/react-ui": "^0.8.0",
     "isbot": "^5",
     "react": "^19.3.0",
     "react-cookie-manager": "^5.4.1",
@@ -22,7 +22,7 @@
   "devDependencies": {
     "@babel/core": "^8.0.7",
     "@neja-digital/config": "^0.1.0",
-    "@neja-digital/css": "^0.7.0",
+    "@neja-digital/css": "^0.8.0",
     "@react-router/dev": "^8.4.0",
     "@rolldown/plugin-babel": "^0.2.4",
     "@types/babel__core": "^7.20.5",
