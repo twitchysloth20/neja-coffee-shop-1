@@ -1,7 +1,9 @@
 import { NJButton, NJInput, NJTextArea } from '@neja-digital/react-ui';
 import { useState, type MouseEvent } from 'react';
+import { contact } from '../../content/home';
 
 export default function ContactForm() {
+  const { title, nameLabel, emailLabel, messageLabel, submitLabel } = contact.form;
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
@@ -18,12 +20,12 @@ export default function ContactForm() {
   return (
     <section className="contact__form-wrapper">
       <h3 className="contact__form-title">
-        Shoot us a message
+        {title}
       </h3>
       <form className="contact__form">
         <NJInput
           type="text"
-          njLabel="First Name"
+          njLabel={nameLabel}
           value={name}
           onChange={(e) => setName(e.target.value)}
           njRounded="tight"
@@ -33,7 +35,7 @@ export default function ContactForm() {
         />
         <NJInput
           type="email"
-          njLabel="Your Email"
+          njLabel={emailLabel}
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           njRounded="tight"
@@ -42,7 +44,7 @@ export default function ContactForm() {
           id="email"
         />
         <NJTextArea
-          njLabel="Your message"
+          njLabel={messageLabel}
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           njRounded="tight"
@@ -59,7 +61,7 @@ export default function ContactForm() {
           njRounded="tight"
           onClick={sendMessage}
         >
-          Submit
+          {submitLabel}
         </NJButton>
       </form>
     </section>
