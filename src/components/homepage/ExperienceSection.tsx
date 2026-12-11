@@ -1,3 +1,4 @@
+import { Link } from 'react-router';
 import { NJButtonLink, NJCard, NJFullSection, NJTextSection1, type TNJCardProps } from '@neja-digital/react-ui';
 import { experience } from '../../content/home';
 
@@ -31,10 +32,11 @@ export default function ExperienceSection() {
 
   const ctaButtonsJsx = (
     <NJButtonLink
+      as={Link}
+      to={cta.href}
       njVariant="solid"
       njColor="primary"
       njRounded="tight"
-      href={cta.href}
     >
       {cta.label}
     </NJButtonLink>
