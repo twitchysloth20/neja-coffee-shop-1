@@ -4,6 +4,10 @@
 /* 125% = 20px at the default browser setting; a percentage (unlike px) still follows the visitor's font-size setting */
 html {
   font-size: 125%;
+
+  @media (prefers-reduced-motion: no-preference) {
+    scroll-behavior: smooth;
+  }
 }
 
 html, body {
